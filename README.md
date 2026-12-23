@@ -34,4 +34,4 @@ PW_CHANNEL=chrome node tests/journey.cjs
 
 設定存在訪客的瀏覽器。分享連結把試算條件放在網址片段，不含房客電費的數字。
 
-字型依 SIL Open Font License 使用，授權檔隨附在 assets。
+程式碼以 [MIT License](LICENSE) 釋出。`assets/work-sans.woff2` 字型依 SIL Open Font License 使用，授權檔在 `assets/work-license.txt`，不在 MIT 範圍內。
