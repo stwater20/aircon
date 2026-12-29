@@ -22,7 +22,7 @@
 <meta name="twitter:image:alt" content="冷氣電費試算操作畫面">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://aircon.sectools.tw/#app","name":"冷氣電費試算","url":"https://aircon.sectools.tw/","description":"填月份、冷氣規格和使用時間，用台電現行級距算出冷氣讓這期電費多幾元。附電費階梯圖、換機回本比較和房客每度電費上限，設定留在瀏覽器。","inLanguage":"zh-Hant-TW","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","featureList":["依台電累進級距計算冷氣增加的電費","兩台冷氣的年電費與回本年數比較","房客每度電費上限對照"],"image":"https://aircon.sectools.tw/og-image.png","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"TWD"},"subjectOf":{"@type":"WebPage","@id":"https://aircon.sectools.tw/guide.html#page","url":"https://aircon.sectools.tw/guide.html"}}</script>
 <!-- /seo -->
-<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css?v=7ffc9990cf">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css?v=6f041d9446">
 <script src="viewport.js?v=70d6f8bbe1" defer></script><script src="tariff.js?v=db717ed256" defer></script><script src="engine.js?v=16177c464a" defer></script><script src="charts.js?v=faf04bcf07" defer></script><script src="app.js?v=0721f169da" defer></script>
 </head><body>
 <div id="night">
@@ -114,7 +114,8 @@
 <section class="basis" aria-labelledby="basisTitle"><h2 id="basisTitle">數字從哪裡來</h2><p id="basis"></p><p>冷氣度數是我們的估計，不是官方公式。算法由 65 個登錄機型反推，過程寫在<a href="guide.html">算法說明</a>。</p><p>沒有計入公共設施分攤、節電獎勵和時間電價。跨夏月的帳單可能和台電差 1 元。</p></section>
 </main>
 <a id="dock" href="#stepTitle" hidden></a>
-<footer class="wrap"><span>設定只存在這個瀏覽器</span><a href="https://sectools.tw/tools/" target="_blank" rel="noopener">SecTools.tw ↗</a></footer>
-<div class="st-support"><a class="st-coffee" href="https://sectools.tw/support" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>小額贊助</span></a></div>
+<footer class="wrap st-footer"><span>設定只存在這個瀏覽器</span>
+  <div class="st-support"><a href="https://sectools.tw/tools/" target="_blank" rel="noopener">SecTools.tw</a><a class="st-coffee" href="https://sectools.tw/support" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>小額贊助</span></a></div>
+</footer>
 <div id="toast" role="status" hidden></div>
 </body></html>

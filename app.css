@@ -79,16 +79,17 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:20px;bo
 @media print{#dock,#toast,.acts,nav{display:none!important}}
 
 /* SecTools.tw support */
-.st-support { display: flex; justify-content: center; align-items: center; box-sizing: border-box; width: 100%; padding: 16px 12px; }
-a.st-coffee {
-  display: inline-flex; align-items: center; justify-content: center;
-  box-sizing: border-box; max-width: 100%; width: fit-content; min-height: 44px;
-  padding: 8px; gap: 6px; border: 0; border-radius: 4px;
-  background: transparent; color: inherit; text-decoration: none; text-transform: none;
-  font: 500 14px/1.4 system-ui, sans-serif; letter-spacing: normal; white-space: nowrap;
+footer.st-footer { flex-wrap: wrap; align-items: center; row-gap: 4px; }
+.st-support { display: flex; align-items: center; flex-wrap: wrap; gap: 0 20px; }
+.st-support a {
+  display: inline-flex; align-items: center; min-height: 44px; gap: 6px;
+  font-size: 14px; font-weight: 500; white-space: nowrap;
+  text-decoration: none; text-underline-offset: 4px;
 }
-a.st-coffee svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; }
-a.st-coffee span { font: inherit; color: inherit; letter-spacing: inherit; }
-a.st-coffee:hover { background: transparent; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-a.st-coffee:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-@media print { .st-support, a.st-coffee { display: none; } }
+.st-support a:hover { text-decoration: underline; }
+.st-support a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.st-coffee svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; }
+@media (max-width: 540px) {
+  .st-support { width: 100%; justify-content: space-between; column-gap: 12px; }
+}
+@media print { .st-support { display: none; } }
